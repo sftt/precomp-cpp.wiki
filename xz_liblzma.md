@@ -18,5 +18,5 @@ Currently precomp only supports compressing using bzip2 which is not too bad. Ho
 - Win7 / 6.1  -> VC++ 10.0 -> Visual C++ 2010 | .NET 4.0 | Server 2008 R2
 - Win8 / 6.2  -> VC++ 11.0 -> Visual C++ 2012 | .NET 4.5 | Server 2012
 - Win8.1 / 6.3 -> VC++ 12 -> Visual C++ 2013 | .NET 4.5.1 | Server 2012 R2
-- Win10 / 6.4-10.0 -> VC++ 14 -> Visual C++ 2015 | .NET 4.5.2
+- Win10 / 6.4-10.0 -> VC++ 14 -> Visual C++ 2015 | .NET 4.6
 - 　　　　　　　  -> VC++ 15 -> Visual C++ 2016 | Server 2016
