@@ -7,11 +7,12 @@ Currently precomp only supports compressing using bzip2 which is not too bad. Ho
 > Even more interesting: Importing liblzma as contrib might also make it possible to allow for recompression of lzma streams. FreeBSD as well as a lot of Linux distributions use xz for their packages. Those often contain gzipped files like manpages and stuff like that. So if precomp could decompress lzma streams, streams with weak compression could be found and dealt with using recursion. A lot of open source projects offer source code in xz compressed tarballs, as well, and precompressing e.g. a project's source iso would greatly benefit from xz support.
 
 - Win98  -> VC++6.0 -> Visual C++ 98
-- WinXP  -> VC++7.0 -> Visual C++ .net 2002 | 2000 Server
-- 　　　  -> VC++7.1 -> Visual C++ .net 2003 | Server 2003
-- 　　　  -> VC++8.0 -> Visual C++ 2005
-- Vista/08 -> VC++9.0 -> Visual C++ 2008 | Server 2008
-- Win7   -> VC++ 10.0 -> Visual C++ 2010 | Server 2008 R2
-- Win8   -> VC++ 11.0 -> Visual C++ 2012 | Server 2012
-- Win8.1 -> VC++ 12 -> Visual C++ 2013 | Server 2012 R2
-- Win10  -> VC++ 14 -> Visual C++ 2015 | Server 2016
+- WinXP  -> VC++7.0 -> Visual C++ .net 2002 | .NET 1.0 | 2000 Server
+- 　　　  -> VC++7.1 -> Visual C++ .net 2003 | .NET 1.1 |  Server 2003
+- 　　　  -> VC++8.0 -> Visual C++ 2005 | .NET 2.0
+- Vista/08 -> VC++9.0 -> Visual C++ 2008 | .NET 3.5 | Server 2008
+- Win7   -> VC++ 10.0 -> Visual C++ 2010 | .NET 4.0 | Server 2008 R2
+- Win8   -> VC++ 11.0 -> Visual C++ 2012 | .NET 4.5 | Server 2012
+- Win8.1 -> VC++ 12 -> Visual C++ 2013 | .NET 4.5.1 | Server 2012 R2
+- Win10  -> VC++ 14 -> Visual C++ 2015 | .NET 4.5.2
+- 　　　  -> VC++ 15 -> Visual C++ 2016 | Server 2016
