@@ -12,11 +12,11 @@ Currently precomp only supports compressing using bzip2 which is not too bad. Ho
 - WinMe / 4.90.3000
 - Win2000 / 5.0
 - WinXP / 5.1 -> VC++7.0 -> Visual C++ .net 2002 | .NET 1.0
-- Svr2003 / 5.2 -> VC++7.1 -> Visual C++ .net 2003 | .NET 1.1
-- 　　　  -> VC++8.0 -> Visual C++ 2005 | .NET 2.0
+- Svr03 / 5.2 -> VC++7.1 -> Visual C++ .net 2003 | .NET 1.1
+- 　　　　　  -> VC++8.0 -> Visual C++ 2005 | .NET 2.0
 - Vista / 6.0 -> VC++9.0 -> Visual C++ 2008 | .NET 3.5 | Server 2008
 - Win7 / 6.1  -> VC++ 10.0 -> Visual C++ 2010 | .NET 4.0 | Server 2008 R2
 - Win8 / 6.2  -> VC++ 11.0 -> Visual C++ 2012 | .NET 4.5 | Server 2012
 - Win8.1 / 6.3 -> VC++ 12 -> Visual C++ 2013 | .NET 4.5.1 | Server 2012 R2
 - Win10 / 6.4-10.0 -> VC++ 14 -> Visual C++ 2015 | .NET 4.5.2
-- 　　　  -> VC++ 15 -> Visual C++ 2016 | Server 2016
+- 　　　　　　　  -> VC++ 15 -> Visual C++ 2016 | Server 2016
